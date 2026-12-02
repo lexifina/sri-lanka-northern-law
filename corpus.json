@@ -1,0 +1,21 @@
+{
+ "corpus": "lk/northern/acts",
+ "path": "sri-lanka/northern/acts",
+ "acts": 12,
+ "future_branch": "future",
+ "publisher": "Northern Provincial Council",
+ "name": "Northern Province",
+ "code": "LK-4",
+ "language": "en",
+ "coverage": "12 acts, 12 dated versions from 2014-11-27 to 2019-02-20; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2014-11-27",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Northern Provincial Council.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
