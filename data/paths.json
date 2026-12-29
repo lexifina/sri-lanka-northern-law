@@ -1,0 +1,78 @@
+{
+"layout": "<kind>/<year>/<number>",
+"since": "2026-12-29",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
+"paths": {
+"department-of-probation-and-child-care-services-statute-of-the-northern-province": "statute/2016/department-of-probation-and-child-care-services-no-05",
+"education-statute-no-02-of-2015": "statute/2015/education-no-02",
+"finance-amendment-statute-of-northern-province-no-04-of-2017": "statute/2017/finance-amendment-statute-of-northern-province-no-04",
+"indigenous-medicine-statute-no-09-of-2016": "statute/2016/indigenous-medicine-no-09",
+"mineral-tax-statute-no-03-of-2017": "statute/2017/mineral-tax-no-03",
+"northern-province-business-names-statute-no-01-of-2018": "statute/2018/northern-province-business-names-no-01",
+"northern-province-child-day-care-centre-statute-no-03-of-2016": "statute/2016/northern-province-child-day-care-centre-no-03",
+"northern-province-child-development-centre-statute-no-04-of-2016": "statute/2016/northern-province-child-development-centre-no-04",
+"northern-province-health-services-amendment-statute-no-10-of-2016": "statute/2016/northern-province-health-services-amendment-no-10",
+"northern-province-tourism-bureau-statute-no-02-of-2017": "statute/2017/northern-province-tourism-bureau-no-02",
+"tranfer-of-court-fines-and-penalties-statute-of-the-northern-province-provincial": "statute/2017/tranfer-of-court-fines-and-penalties-no-01",
+"transfer-of-stamp-duty-statute-of-the-northern-province-no-02-of-2014": "statute/2014/transfer-of-stamp-duty-statute-of-the-northern-province-no-02"
+},
+"place": [
+[
+"([a-z0-9-]+?)-statutes?-no-(\\d+)-of-(1[6-9]\\d\\d|20[0-2]\\d)",
+"statute/\\3/\\1-no-\\2"
+],
+[
+"([a-z0-9-]+?)-charter-no-(\\d+)-of-(1[6-9]\\d\\d|20[0-2]\\d)",
+"charter/\\3/\\1-no-\\2"
+],
+[
+"([a-z0-9-]*?charter[a-z0-9-]*?)(?:-of)?(?:-the-year)?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"charter/\\2/\\1"
+],
+[
+"(precept-no-\\d+)-of-(1[6-9]\\d\\d|20[0-2]\\d)",
+"precept/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(order|regulations?|rules)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z0-9-]+?)(?:-of)?(?:-the-year)?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"statute/\\2/\\1"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-(\\d\\d)-(\\d\\d)-([0-9a-z-]+)",
+"\\1/\\2/\\3-\\4-\\5"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+"\\1/\\2/\\3"
+],
+[
+"([a-z][a-z-]*?)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"([a-z0-9-]+)-regulations?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"regulation/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(act|law|code|ordinance|rules|statute|decree|order)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z][a-z0-9-]+)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"act/\\2/\\1"
+],
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+]
+],
+"unplaced": "hold"
+}
